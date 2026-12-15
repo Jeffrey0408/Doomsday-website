@@ -140,6 +140,16 @@ const characters = [
             <strong>Clea,</strong> who reveals that his actions have
             caused an incursion. Together, they enter the
             <strong>Dark Dimension</strong> to resolve it.</p>
+
+            <strong>Dark Dimension</strong> to resolve it.</p>
+
+            <p>Strange later <strong>discovers</strong> that
+            <strong>Doctor Doom</strong> is responsible for the
+            <strong>incursions</strong> and is hunting down those
+            <strong>capable</strong> of <strong>stopping him.</strong>
+            He seeks help from <strong>Wong,</strong> but Doom manages to
+            <strong>penetrate</strong> the magical defences of
+            <strong>the Sanctum Sanctorum.</strong></p>
         `
     },
 
@@ -176,6 +186,13 @@ const characters = [
             Wanda destroys <strong>Mount Wundagore</strong> and
             every copy of the Darkhold across the multiverse.
             Her ultimate fate remains uncertain.</p>
+
+            Her ultimate fate remains uncertain.</p>
+
+            <p><strong>Doctor Doom</strong> later <strong>resurrects</strong>
+            Wanda beneath the ruins of Mount Wundagore, intending to
+            <strong>use</strong> her <strong>powerful chaos magic</strong>
+            for his <strong>own purposes.</strong></p>
         `
     },
 
