@@ -1,0 +1,205 @@
+
+/* =========================
+   MULTIVERSE AANPASSINGEN
+========================= */
+
+/* SAM WILSON */
+
+.saga-page[data-character="sam"] .character-content {
+    width: 65%;
+}
+
+.saga-page[data-character="sam"] h1 {
+    font-size: 6.2vw;
+}
+
+.saga-page[data-character="sam"] .description {
+    width: 62%;
+}
+
+.saga-page[data-character="sam"] .character-image {
+    width: 36%;
+    height: 57%;
+}
+
+
+/* THOR */
+
+.saga-page[data-character="thor-mv"] .character-image {
+    width: 34%;
+    height: 85%;
+}
+
+
+/* LOKI */
+
+.saga-page[data-character="loki-mv"] .character-image {
+    width: 33%;
+    height: 100%;
+    bottom: 5%;
+}
+
+
+/* DOCTOR STRANGE */
+
+.saga-page[data-character="strange-mv"] .character-image {
+    width: 39%;
+    height: 84%;
+}
+
+
+/* SCARLET WITCH */
+
+.saga-page[data-character="wanda-mv"] .character-image {
+    left: 20%;
+    width: 34%;
+    height: 83%;
+}
+
+.saga-page[data-character="wanda-mv"] .character-content {
+    left: 51%;
+    width: 41%;
+}
+
+
+/* FANTASTIC FOUR */
+
+.saga-page[data-character="f4"] .character-image {
+    width: 55%;
+    height: 65%;
+    right: 3%;
+    bottom: 7%;
+}
+
+
+/* SENTRY */
+
+.saga-page[data-character="sentry"] .character-image {
+    width: 25%;
+    height: 80%;
+    right: 5%;
+    bottom: 3%;
+}
+
+.saga-page[data-character="sentry"] .character-content {
+    left: 38%;
+    width: 41%;
+}
+
+.saga-page[data-character="sentry"] h1 {
+    font-size: 6vw;
+    white-space: nowrap;
+}
+
+
+/* VOID */
+
+.void-image {
+    position: absolute;
+    left: 23%;
+    bottom: 3%;
+    width: 25%;
+    height: 76%;
+    object-fit: contain;
+    object-position: bottom center;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.void-image[hidden] {
+    display: none;
+}
+
+
+/* SENTRY / VOID KAART */
+
+.character-card .hover-image {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.25s;
+    filter: brightness(1);
+}
+
+.character-card:hover .hover-image {
+    opacity: 1;
+}
+
+.character-card .hover-title {
+    display: none;
+}
+
+.character-card:hover .default-title {
+    display: none;
+}
+
+.character-card:hover .hover-title {
+    display: block;
+}
+
+.character-card.sentry-card {
+    --character-color: #c62929;
+}
+
+.character-card.sentry-card:hover {
+    --character-color: #ffbf59;
+}
+
+
+/* MOBIELE AANPASSINGEN */
+
+@media (max-width: 600px) {
+
+    .saga-page[data-character] .character-content {
+        left: auto;
+        width: 100%;
+    }
+
+    .saga-page[data-character] .character-image {
+        left: auto;
+        right: auto;
+        bottom: auto;
+        width: 100%;
+        height: 320px;
+    }
+
+    .saga-page[data-character] h1 {
+        font-size: 42px;
+        white-space: normal;
+    }
+
+    .saga-page[data-character] .description {
+        width: 100%;
+    }
+
+    .void-image {
+        display: none;
+    }
+}
+
+/* THOR GROTER MAKEN */
+
+.saga-page[data-character="thor-mv"] .character-image {
+    width: 45%;
+    height: 90%;
+    right: 0;
+    bottom: 0;
+}
+
+/* VOID GROTER MAKEN */
+
+.saga-page .void-image {
+    width: 38%;
+    height: 90%;
+    left: 12%;
+    bottom: 3%;
+    object-fit: contain;
+    object-position: bottom center;
+}
+
+.saga-page[data-character="loki-mv"] .character-image {
+    width: 35%;
+    height: 85%;
+    right: 3%;
+    bottom: 8%;
+}
